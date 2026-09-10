@@ -15,6 +15,7 @@ The notebooks were developed for the analysis of MINFLUX localization datasets. 
 | `Localization Precision Plotter.ipynb` | Loads MINFLUX localization precision CSVs and plots pooled precision distributions for sigma values. |
 | `Intensities Plotter.ipynb` | Loads intensity CSV files and generates publication-style Na,K-ATPase α1 / β1 intensity comparison plots and summary CSVs. |
 | `Points per ROI Plotter.ipynb` | Loads ROI summary CSVs and compares the number of localizations per ROI between conditions. |
+| `Sequential NND Benchmark Simulations.ipynb` | Simulates synthetic 2D point patterns with known cluster parameters, computes k-NND curves, and benchmarks the NND modelling algorithm by assessing whether it recovers the ground truth cluster size. |
 
 ## Expected input data
 
